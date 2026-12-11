@@ -77,7 +77,7 @@ namespace ctranslate2 {
 
 
   static void set_thread_affinity(std::thread& thread, int index) {
-// awayLiveTranslator patch: bionic has no pthread_setaffinity_np at our API level.
+// awLiveTranslator patch: bionic has no pthread_setaffinity_np at our API level.
 #if !defined(__linux__) || defined(_OPENMP) || defined(__ANDROID__)
     (void)thread;
     (void)index;

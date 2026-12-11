@@ -1,6 +1,6 @@
 # Third-party notices
 
-awayLiveTranslator builds on the following software and models.
+awLiveTranslator builds on the following software and models.
 
 ## Compiled into the app (`app/src/main/cpp/third_party`)
 
@@ -18,7 +18,7 @@ LAME is linked into `libawaylt.so`. Its source is included unchanged under
 with a modified LAME, as the LGPL asks.
 
 Two small patches were made to CTranslate2 for Android (both marked
-`awayLiveTranslator patch` in the source): `src/thread_pool.cc` (no thread affinity call,
+`awLiveTranslator patch` in the source): `src/thread_pool.cc` (no thread affinity call,
 missing in Bionic) and `src/utils.cc` (its element-wise thread pool is kept at one thread
 on Android; the matrix products still run on several).
 

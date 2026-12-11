@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AwayLiveTranslator</string>
+    <string name="app_name">awLiveTranslator</string>
     <string name="start">開始翻譯</string>
     <string name="stop">停止翻譯</string>
     <string name="text_size">文字大小</string>

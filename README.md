@@ -1,9 +1,9 @@
-# AwayLiveTranslator
+# awLiveTranslator
 
 手機版會議即時翻譯：收音 → 語音辨識 (ASR) → 翻譯，全部在手機上執行，錄音與文字不會上傳。
 桌面版是 AwayMeetingTranslator，這裡沿用它的辨識引擎、斷句方式與資料庫格式。
 
-下載 APK：<https://www.awaysu.cc/software/awaylivetranslator>
+下載 APK：<https://www.awaysu.cc/software/awlivetranslator>
 
 - 語音辨識：Cohere Transcribe 2.0 Nano（`app/src/main/cpp/asr`，桌面版引擎的 ARM64 NEON 移植）
 - 翻譯：Opus-MT 英→中／中→英（CTranslate2 + Ruy，INT8），中文輸出再轉成繁體

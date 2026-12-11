@@ -89,7 +89,7 @@ namespace ctranslate2 {
 #ifdef _OPENMP
     omp_set_num_threads(num_threads);
 #elif defined(CT2_WITH_RUY) && defined(__ANDROID__)
-    // awayLiveTranslator patch: only Ruy (GEMM) runs multi-threaded. The BS_thread_pool based
+    // awLiveTranslator patch: only Ruy (GEMM) runs multi-threaded. The BS_thread_pool based
     // parallel_for used for element-wise ops is 10-20x slower than serial on Android big.LITTLE
     // cores (measured on Pixel 10: 6 s vs 0.18 s for a 3 sentence batch at 4 threads).
     cpu::set_num_threads(1);

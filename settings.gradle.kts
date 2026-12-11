@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "awayLiveTranslator"
+rootProject.name = "awLiveTranslator"
 include(":app")

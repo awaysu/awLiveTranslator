@@ -408,8 +408,8 @@ class MainActivity : AppCompatActivity(), Live.Listener {
     private fun follow(scroll: ScrollView) = scroll.post { scroll.fullScroll(View.FOCUS_DOWN) }
 
     companion object {
-        const val DOWNLOAD_URL = "https://www.awaysu.cc/software/awaylivetranslator"
-        const val SOURCE_URL = "https://github.com/awaysu/AwayLiveTranslator"
+        const val DOWNLOAD_URL = "https://www.awaysu.cc/software/awlivetranslator"
+        const val SOURCE_URL = "https://github.com/awaysu/awLiveTranslator"
         private const val KEY_TEXT_SIZE = "text_size_sp"
         private const val MIN_SIZE = 12
         private const val MAX_SIZE = 44
