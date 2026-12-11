@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- debug builds only: adb shell am instrument -w cc.awaysu.livetranslator/.SelfTest -->
+    <instrumentation
+        android:name=".SelfTest"
+        android:label="pipeline self-test"
+        android:targetPackage="cc.awaysu.livetranslator" />
+</manifest>

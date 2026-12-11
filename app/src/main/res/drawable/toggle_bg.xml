@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- start = blue, stop (activated) = red, busy (disabled) = grey -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#40FFFFFF">
+    <item>
+        <selector>
+            <item android:state_enabled="false"><shape><solid android:color="#9DB4CB" /><corners android:radius="24dp" /></shape></item>
+            <item android:state_activated="true"><shape><solid android:color="@color/danger" /><corners android:radius="24dp" /></shape></item>
+            <item><shape><solid android:color="@color/accent_strong" /><corners android:radius="24dp" /></shape></item>
+        </selector>
+    </item>
+</ripple>

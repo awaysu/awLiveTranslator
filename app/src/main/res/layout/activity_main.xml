@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/chip"
+        android:paddingStart="12dp"
+        android:paddingTop="5dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="5dp"
+        android:textColor="@color/dim"
+        android:textSize="13sp"
+        android:visibility="gone" />
+
+    <!-- the two boxes: stacked in portrait, side by side in landscape (MainActivity.arrangePanels) -->
+    <LinearLayout
+        android:id="@+id/panels"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="4dp">
+
+    <!-- upper box: speech recognition -->
+    <LinearLayout
+        android:id="@+id/panelAsr"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="4dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="6dp">
+
+            <Spinner android:id="@+id/asrType" style="@style/PanelSpinner" />
+            <Spinner android:id="@+id/asrLang" style="@style/PanelSpinner" />
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+            <TextView
+                android:id="@+id/asrCopy"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:background="@drawable/chip_bg"
+                android:drawableStart="@drawable/ic_copy"
+                android:drawablePadding="4dp"
+                android:gravity="center_vertical"
+                android:paddingStart="10dp"
+                android:paddingEnd="12dp"
+                android:text="@string/copy"
+                android:textColor="@color/head"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <ScrollView
+            android:id="@+id/asrScroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/panel_bg"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/asrText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/asr_hint"
+                    android:lineSpacingMultiplier="1.15"
+                    android:textColor="@color/text"
+                    android:textColorHint="#9DB4CB"
+                    android:textIsSelectable="true" />
+
+                <TextView
+                    android:id="@+id/asrPartial"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingMultiplier="1.15"
+                    android:textColor="@color/accent_strong"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <!-- lower box: translation -->
+    <LinearLayout
+        android:id="@+id/panelTr"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="4dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="6dp">
+
+            <Spinner android:id="@+id/trType" style="@style/PanelSpinner" />
+            <Spinner android:id="@+id/trLang" style="@style/PanelSpinner" />
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+            <TextView
+                android:id="@+id/trCopy"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:background="@drawable/chip_bg"
+                android:drawableStart="@drawable/ic_copy"
+                android:drawablePadding="4dp"
+                android:gravity="center_vertical"
+                android:paddingStart="10dp"
+                android:paddingEnd="12dp"
+                android:text="@string/copy"
+                android:textColor="@color/head"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <ScrollView
+            android:id="@+id/trScroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/panel_bg"
+            android:fillViewport="true">
+
+            <TextView
+                android:id="@+id/trText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/tr_hint"
+                android:lineSpacingMultiplier="1.15"
+                android:padding="10dp"
+                android:textColor="@color/text"
+                android:textColorHint="#9DB4CB"
+                android:textIsSelectable="true" />
+        </ScrollView>
+    </LinearLayout>
+    </LinearLayout>
+
+    <!-- toolbar at the bottom: level meter 1/5, start/stop 3/5, "more" 1/5 -->
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/bar"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp">
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+            <cc.awaysu.livetranslator.LevelMeterView
+                android:id="@+id/meter"
+                android:layout_width="match_parent"
+                android:layout_height="34dp"
+                android:layout_gravity="center"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="8dp"
+                android:contentDescription="聲音大小" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/btnToggle"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="3"
+            android:background="@drawable/toggle_bg"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/toggleIcon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="6dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_start"
+                app:tint="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/toggleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/start"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btnMore"
+            style="@style/ToolButton"
+            android:drawableTop="@drawable/ic_more"
+            android:text="@string/more" />
+    </LinearLayout>
+</LinearLayout>

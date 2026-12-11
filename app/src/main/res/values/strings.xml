@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AwayLiveTranslator</string>
+    <string name="start">開始翻譯</string>
+    <string name="stop">停止翻譯</string>
+    <string name="text_size">文字大小</string>
+    <string name="database">資料庫</string>
+    <string name="about">關於</string>
+    <string name="more">其他</string>
+    <string name="segmentation">斷句設定</string>
+    <string name="glossary">術語表</string>
+    <string name="direction">翻譯方向</string>
+    <string name="stopping">停止中…</string>
+    <string name="copy">複製</string>
+    <string name="asr_title">語音辨識</string>
+    <string name="tr_title">翻譯</string>
+    <string name="asr_hint">按「開始翻譯」後，辨識出的英文會顯示在這裡</string>
+    <string name="tr_hint">中文翻譯會顯示在這裡</string>
+    <string name="copied">已複製全部文字</string>
+    <string name="nothing_to_copy">目前沒有文字</string>
+</resources>

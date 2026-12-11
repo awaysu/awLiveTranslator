@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- light blue look shared with AwayMeetingTranslator -->
+    <color name="bg">#EEF5FF</color>
+    <color name="panel">#FFFFFF</color>
+    <color name="bar">#DCEBFF</color>
+    <color name="chip">#E6F0FF</color>
+    <color name="line">#B9D2EE</color>
+    <color name="edge">#8EADD0</color>
+    <color name="text">#16324A</color>
+    <color name="dim">#4F6F89</color>
+    <color name="head">#315B78</color>
+    <color name="accent">#79AEEA</color>
+    <color name="accent_strong">#3F86D6</color>
+    <color name="warn">#B45309</color>
+    <color name="danger">#E45468</color>
+    <color name="meter_off">#C3D6EC</color>
+    <color name="meter_on">#3FAE6B</color>
+    <color name="meter_hot">#E45468</color>
+</resources>

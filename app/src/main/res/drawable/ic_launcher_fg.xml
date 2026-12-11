@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- everything stays inside the 66dp safe zone of an adaptive icon -->
+    <!-- microphone -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M47,33a7,7 0,0 1,14 0v15a7,7 0,0 1,-14 0z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M40,47h3.5a10.5,10.5 0,0 0,21 0H68a14,14 0,0 1,-12.2 13.9V67H62v3.5H46V67h6.2v-6.1A14,14 0,0 1,40 47z" />
+    <!-- two lines of text underneath: original and translation -->
+    <path android:fillColor="#CCFFFFFF" android:pathData="M38,75h32v3H38zM43,81h22v3H43z" />
+</vector>
